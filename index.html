@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main">
+        <div class="display"> 
+            
+           <input type="text" value="" disabled id="subval">
+           <input type="text" value="0" id="inputval">     
+        </div>
+        <div class="buttons">
+            <button onclick="removeLastdigit()">Del</button>
+            <button  onclick="Temphistory('H')">H</button>
+            <button onclick="percentage('%')">%</button>
+            <button onclick="solve()">=</button>
+            <button onclick="getvalue('1')">1</button>
+            <button onclick="getvalue('2')">2</button>
+            <button onclick="getvalue('3')">3</button>
+            <button onclick="getvalue('-')">-</button>
+            <button onclick="getvalue('4')">4</button>
+            <button onclick="getvalue('5')">5</button>
+            <button onclick="getvalue('6')">6</button>
+            <button onclick="getvalue('+')">+</button>
+            <button onclick="getvalue('7')">7</button>
+            <button onclick="getvalue('8')">8</button>
+            <button onclick="getvalue('9')">9</button>
+            <button onclick="getvalue('*')">*</button>
+            <button onclick="getvalue('0')">0</button>
+            <button onclick="clearall()">AC</button>
+            <button onclick="getvalue('.')">.</button>
+            <button onclick="getvalue('/')">/</button>
+
+        </div>
+    </div>
+    <div class="h">
+        <div class="showall">
+            <button>History</button>
+        </div>
+        <div class="bottom-history"> 
+            <div value="" id="hDiv"></div> 
+        </div>
+    </div>
+    <script src="index.js">
+    </script>
+    
+</body>
+</html>
